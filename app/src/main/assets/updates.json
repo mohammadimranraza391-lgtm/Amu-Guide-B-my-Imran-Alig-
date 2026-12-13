@@ -1,0 +1,72 @@
+[
+  {
+    "id": "upd_01",
+    "category": "APPLICATION",
+    "categoryLabelEn": "Application Notice",
+    "categoryLabelHi": "आवेदन सूचना",
+    "titleEn": "Sample Placeholder: Check Official AMU Guide to Admissions Before Applying",
+    "titleHi": "नमूना सूचना: आवेदन से पहले आधिकारिक AMU प्रवेश गाइड अवश्य जांचें",
+    "summaryEn": "Application form dates, fee structure, and course-wise eligibility are published exclusively by the Office of the Controller of Examinations, AMU. Always verify dates on the official portal.",
+    "summaryHi": "आवेदन तिथियां, शुल्क और पात्रता केवल AMU परीक्षा नियंत्रक कार्यालय द्वारा जारी की जाती हैं। सदैव आधिकारिक पोर्टल देखें।",
+    "publicationDate": "2026 (Verify Live Portal)",
+    "source": "AMU Controller of Examinations (Official Portal Reference)",
+    "officialUrl": "https://www.amucontrollerexams.com/",
+    "isSamplePlaceholder": true
+  },
+  {
+    "id": "upd_02",
+    "category": "SCHEDULE",
+    "categoryLabelEn": "Exam Schedule",
+    "categoryLabelHi": "परीक्षा कार्यक्रम",
+    "titleEn": "Sample Placeholder: Entrance Test Schedules & Admit Card Advisories",
+    "titleHi": "नमूना सूचना: प्रवेश परीक्षा कार्यक्रम और एडमिट कार्ड जानकारी",
+    "summaryEn": "Do not rely on unverified social media dates. Confirm your test date, reporting time, and centre code directly from your official AMU Admit Card.",
+    "summaryHi": "असत्यापित तिथियों पर भरोसा न करें। परीक्षा तिथि, समय और केंद्र की पुष्टि अपने आधिकारिक एडमिट कार्ड से करें।",
+    "publicationDate": "2026 (Verify Live Portal)",
+    "source": "amucontrollerexams.com",
+    "officialUrl": "https://www.amucontrollerexams.com/",
+    "isSamplePlaceholder": true
+  },
+  {
+    "id": "upd_03",
+    "category": "SYLLABUS",
+    "categoryLabelEn": "Syllabus Update",
+    "categoryLabelHi": "सिलेबस अपडेट",
+    "titleEn": "Sample Placeholder: School, UG & PG Syllabus Alignment Check",
+    "titleHi": "नमूना सूचना: स्कूल, UG व PG सिलेबस मिलान निर्देश",
+    "summaryEn": "AMU occasionally updates CUET-UG participation or departmental test syllabi. Always download the latest official syllabus PDF before finalizing your study plan.",
+    "summaryHi": "CUET-UG या विभागीय परीक्षा पाठ्यक्रम में बदलाव की पुष्टि के लिए आधिकारिक वेबसाइट से नवीनतम सिलेबस पीडीएफ डाउनलोड करें।",
+    "publicationDate": "2026 (Verify Live Portal)",
+    "source": "AMU Admissions Official Archive",
+    "officialUrl": "https://www.amucontrollerexams.com/",
+    "isSamplePlaceholder": true
+  },
+  {
+    "id": "upd_04",
+    "category": "ANSWER_KEY",
+    "categoryLabelEn": "Answer Key",
+    "categoryLabelHi": "उत्तर कुंजी",
+    "titleEn": "Sample Placeholder: Official Provisional & Final Answer Key Portal",
+    "titleHi": "नमूना सूचना: आधिकारिक अनंतिम एवं अंतिम उत्तर कुंजी पोर्टल",
+    "summaryEn": "After entrance exams conclude, provisional keys and challenge windows are posted strictly on the official AMU Controller website.",
+    "summaryHi": "परीक्षा के बाद आधिकारिक उत्तर कुंजी और आपत्ति विंडो केवल AMU परीक्षा नियंत्रक वेबसाइट पर जारी की जाती है।",
+    "publicationDate": "2026 (Verify Live Portal)",
+    "source": "AMU Controller of Examinations",
+    "officialUrl": "https://www.amucontrollerexams.com/",
+    "isSamplePlaceholder": true
+  },
+  {
+    "id": "upd_05",
+    "category": "RESULT",
+    "categoryLabelEn": "Results & Counselling",
+    "categoryLabelHi": "परिणाम व काउंसलिंग",
+    "titleEn": "Sample Placeholder: Firm Lists, Chance Memo & Counselling Schedules",
+    "titleHi": "नमूना सूचना: चयन सूची, चांस मेमो और काउंसलिंग कार्यक्रम",
+    "summaryEn": "Check Select Lists, Chance Memo Lists, Special Category Lists, and online counselling portals only via official AMU notifications.",
+    "summaryHi": "चयन सूची, चांस मेमो और ऑनलाइन काउंसलिंग की जानकारी केवल आधिकारिक AMU वेबसाइट से प्राप्त करें।",
+    "publicationDate": "2026 (Verify Live Portal)",
+    "source": "AMU Admission Section",
+    "officialUrl": "https://www.amucontrollerexams.com/",
+    "isSamplePlaceholder": true
+  }
+]

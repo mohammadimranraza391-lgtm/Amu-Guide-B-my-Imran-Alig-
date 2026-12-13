@@ -1,0 +1,80 @@
+[
+  {
+    "id": "paper_class_vi_archive",
+    "courseId": "class_vi",
+    "titleEn": "Class VI Entrance Paper Guide & Pattern Overview",
+    "titleHi": "कक्षा 6 प्रवेश प्रश्न-पत्र पैटर्न एवं संदर्भ",
+    "yearLabel": "Reference Archive (Sample Guide)",
+    "subjectFocus": "Languages (Eng/Urdu/Hindi) • Maths • Science",
+    "descriptionEn": "Review section-wise topic distribution and practice with original DEMO questions modelled on NCERT Class V difficulty. Official past papers should be sourced only from authorized AMU publications or university library archives.",
+    "descriptionHi": "NCERT कक्षा 5 स्तर पर आधारित विषयवार विश्लेषण और मूल DEMO अभ्यास प्रश्न। आधिकारिक प्रश्न-पत्र केवल अधिकृत स्रोतों से प्राप्त करें।",
+    "isPlaceholderResource": true,
+    "linkedMockTestId": "mock_class_vi",
+    "officialPortalUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "paper_class_ix_archive",
+    "courseId": "class_ix",
+    "titleEn": "Class IX Entrance Paper Guide & Topic Weightage",
+    "titleHi": "कक्षा 9 प्रवेश प्रश्न-पत्र विश्लेषण",
+    "yearLabel": "Reference Archive (Sample Guide)",
+    "subjectFocus": "Languages • NCERT Class VIII Maths & Science",
+    "descriptionEn": "Understand recurring NCERT Class VIII chapters in Mathematics and Science without relying on unverified or copyrighted PDFs. Practice using our original Class IX DEMO test.",
+    "descriptionHi": "कक्षा 8 NCERT गणित और विज्ञान के महत्वपूर्ण अध्यायों का विश्लेषण। हमारे मूल DEMO मॉक टेस्ट से अभ्यास करें।",
+    "isPlaceholderResource": true,
+    "linkedMockTestId": "mock_class_ix",
+    "officialPortalUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "paper_class_xi_archive",
+    "courseId": "class_xi",
+    "titleEn": "Class XI (Science / Humanities) Paper Pattern Reference",
+    "titleHi": "कक्षा 11 (साइंस / आर्ट्स) पेपर पैटर्न गाइड",
+    "yearLabel": "Reference Archive (Sample Guide)",
+    "subjectFocus": "NCERT IX–X Science/SST • Maths • GK • Indo-Islamic",
+    "descriptionEn": "Structured analysis of question distribution across Science, Maths, General Knowledge, and Indo-Islamic Culture. Verify negative marking rules in the official AMU Guide.",
+    "descriptionHi": "विज्ञान, गणित, सामान्य ज्ञान और इंडो-इस्लामिक कल्चर के प्रश्नों का विश्लेषण। नेगेटिव मार्किंग नियम आधिकारिक गाइड से जांचें।",
+    "isPlaceholderResource": true,
+    "linkedMockTestId": "mock_class_xi",
+    "officialPortalUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "paper_ug_ba_archive",
+    "courseId": "ug_ba",
+    "titleEn": "BA (Hons) Entrance Paper Structure & Practice",
+    "titleHi": "BA (ऑनर्स) प्रश्न-पत्र संरचना व अभ्यास",
+    "yearLabel": "Reference Archive (Sample Guide)",
+    "subjectFocus": "English • Indo-Islamic • General Awareness • Reasoning",
+    "descriptionEn": "Explore core recurring themes in English, Aligarh Movement, Polity, and Reasoning. External PDF placeholder points to the official AMU Controller portal.",
+    "descriptionHi": "अंग्रेज़ी, अलीगढ़ आंदोलन, राजव्यवस्था और रीजनिंग के प्रमुख विषयों की रूपरेखा।",
+    "isPlaceholderResource": true,
+    "linkedMockTestId": "mock_ug_ba",
+    "officialPortalUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "paper_ug_law_archive",
+    "courseId": "ug_law",
+    "titleEn": "BA LLB (Hons) Entrance Paper Pattern Guide",
+    "titleHi": "BA LLB (ऑनर्स) पेपर पैटर्न गाइड",
+    "yearLabel": "Reference Archive (Sample Guide)",
+    "subjectFocus": "English • Legal Reasoning • Current Affairs",
+    "descriptionEn": "Breakdown of passage-based English, constitutional polity, and principle-fact legal reasoning questions. Try the BA LLB DEMO mock test inside the app.",
+    "descriptionHi": "अंग्रेज़ी, संविधान और विधिक तर्कशक्ति प्रश्नों का पैटर्न विश्लेषण। ऐप में BA LLB DEMO मॉक टेस्ट हल करें।",
+    "isPlaceholderResource": true,
+    "linkedMockTestId": "mock_ug_law",
+    "officialPortalUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "paper_ug_bsc_bcom_archive",
+    "courseId": "ug_bsc",
+    "titleEn": "BSc & BCom (Hons) Reference Pattern Guide",
+    "titleHi": "BSc व BCom (ऑनर्स) संदर्भ पैटर्न गाइड",
+    "yearLabel": "Reference Archive (Sample Guide)",
+    "subjectFocus": "PCM/PCB • Commerce • English",
+    "descriptionEn": "Official syllabus-aligned paper overview for Science and Commerce UG aspirants. Always check amucontrollerexams.com for official updates.",
+    "descriptionHi": "विज्ञान और वाणिज्य स्नातक अभ्यर्थियों के लिए सिलेबस-आधारित प्रश्न-पत्र संदर्भ।",
+    "isPlaceholderResource": true,
+    "linkedMockTestId": "mock_ug_bsc",
+    "officialPortalUrl": "https://www.amucontrollerexams.com/"
+  }
+]

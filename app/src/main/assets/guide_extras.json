@@ -1,0 +1,69 @@
+{
+  "roadmap": [
+    {
+      "step": 1,
+      "titleEn": "Verify Official Syllabus & Eligibility",
+      "titleHi": "आधिकारिक सिलेबस और पात्रता जांचें",
+      "descEn": "Start by checking your target course's official AMU Guide to Admissions on amucontrollerexams.com.",
+      "descHi": "अपनी लक्षित परीक्षा का नवीनतम सिलेबस और पात्रता आधिकारिक AMU वेबसाइट से जांचकर शुरुआत करें।"
+    },
+    {
+      "step": 2,
+      "titleEn": "Build NCERT & Core Foundations",
+      "titleHi": "NCERT और मुख्य विषयों की नींव मजबूत करें",
+      "descEn": "Read subject-wise bilingual notes carefully and highlight formulas, dates, and Indo-Islamic facts.",
+      "descHi": "विषयवार द्विभाषी नोट्स पढ़ें और सूत्र, तिथियां व इंडो-इस्लामिक तथ्य नोट करें।"
+    },
+    {
+      "step": 3,
+      "titleEn": "Daily Practice & Pattern Analysis",
+      "titleHi": "दैनिक अभ्यास और पेपर पैटर्न विश्लेषण",
+      "descEn": "Solve daily practice MCQs and review previous paper topic weightage to spot high-yield chapters.",
+      "descHi": "प्रतिदिन अभ्यास प्रश्न हल करें और पिछले वर्षों के पैटर्न के अनुसार मुख्य अध्यायों पर ध्यान दें।"
+    },
+    {
+      "step": 4,
+      "titleEn": "Timed Mock Tests & Mistake Log",
+      "titleHi": "समयबद्ध मॉक टेस्ट और त्रुटि सुधार",
+      "descEn": "Take timed DEMO mock tests, use Mark for Review wisely, and study every wrong answer explanation.",
+      "descHi": "समय सीमा के साथ मॉक टेस्ट दें और प्रत्येक गलत उत्तर की व्याख्या ध्यान से पढ़ें।"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq_1",
+      "qEn": "Is AMU Entrance Guide By Imran Alig an official AMU platform?",
+      "qHi": "क्या AMU Entrance Guide By Imran Alig एक आधिकारिक AMU ऐप/वेबसाइट है?",
+      "aEn": "No. This is an independent, free educational initiative created by Imran Alig to help students prepare. It is not affiliated with or endorsed by Aligarh Muslim University.",
+      "aHi": "नहीं। यह इमरान अलीग द्वारा छात्रों की निःशुल्क सहायता के लिए बनाई गई एक स्वतंत्र शैक्षिक पहल है और अलीगढ़ मुस्लिम विश्वविद्यालय से संबद्ध नहीं है।"
+    },
+    {
+      "id": "faq_2",
+      "qEn": "Are the mock tests and daily questions official AMU exam papers?",
+      "qHi": "क्या इसमें दिए गए मॉक टेस्ट आधिकारिक AMU प्रश्न-पत्र हैं?",
+      "aEn": "No. All mock tests and daily practice sets are clearly labelled DEMO and consist of original practice questions designed for preparation only.",
+      "aHi": "नहीं। सभी मॉक टेस्ट और दैनिक अभ्यास प्रश्न स्पष्ट रूप से DEMO के रूप में चिह्नित हैं और केवल अभ्यास हेतु बनाए गए मूल प्रश्न हैं।"
+    },
+    {
+      "id": "faq_3",
+      "qEn": "Where should I verify admission dates, fees, and official results?",
+      "qHi": "मुझे प्रवेश तिथियां, शुल्क और परिणाम कहां से सत्यापित करने चाहिए?",
+      "aEn": "Always verify official admission notices, exam schedules, syllabi, answer keys, and results on the official AMU Controller of Examinations portal: amucontrollerexams.com.",
+      "aHi": "सभी आधिकारिक सूचनाएं, परीक्षा तिथियां, सिलेबस, उत्तर कुंजी और परिणाम सदैव amucontrollerexams.com पर ही सत्यापित करें।"
+    },
+    {
+      "id": "faq_4",
+      "qEn": "Is the study material completely free?",
+      "qHi": "क्या यहां सभी अध्ययन सामग्री और मॉक टेस्ट निःशुल्क हैं?",
+      "aEn": "Yes, all notes, syllabus guides, daily questions, and mock tests provided in this platform are 100% free for students.",
+      "aHi": "हाँ, इस प्लेटफॉर्म पर उपलब्ध सभी नोट्स, गाइड, दैनिक प्रश्न और मॉक टेस्ट छात्रों के लिए पूरी तरह निःशुल्क हैं।"
+    },
+    {
+      "id": "faq_5",
+      "qEn": "How is my mock test progress and bookmark data stored?",
+      "qHi": "मेरा मॉक टेस्ट इतिहास और बुकमार्क डेटा कैसे सुरक्षित रहता है?",
+      "aEn": "In this free static edition, non-sensitive demo progress (bookmarks, daily streak, test history, theme, and language) is stored locally on your device. No account login is required.",
+      "aHi": "इस निःशुल्क संस्करण में आपका अभ्यास इतिहास, बुकमार्क, थीम और भाषा सेटिंग आपके डिवाइस में ही सुरक्षित रहती हैं।"
+    }
+  ]
+}

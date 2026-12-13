@@ -1,0 +1,6 @@
+{
+  "name": "AMU Entrance Guide",
+  "description": "Independent educational platform by Imran Alig for AMU entrance exam preparation with bilingual study notes, demo mock tests, previous paper guides, and admission updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

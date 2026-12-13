@@ -1,0 +1,129 @@
+[
+  {
+    "id": "note_indo_islamic_01",
+    "subjectEn": "Indo-Islamic Culture",
+    "subjectHi": "इंडो-इस्लामिक कल्चर",
+    "titleEn": "Aligarh Movement & Sir Syed Ahmad Khan: Core Timeline",
+    "titleHi": "अलीगढ़ आंदोलन और सर सैयद अहमद खान: प्रमुख घटनाक्रम",
+    "courseIds": ["class_xi", "ug_ba"],
+    "language": "BILINGUAL",
+    "chapterTag": "Chapter 1 • Foundation",
+    "summaryEn": "Key milestones from Scientific Society (1864) to MAO College (1875/1877) and AMU Act (1920), plus essential books and journals.",
+    "summaryHi": "साइंटिफिक सोसाइटी (1864) से लेकर एमएओ कॉलेज (1875/1877) और एएमयू अधिनियम (1920) तक के मुख्य पड़ाव।",
+    "contentEn": "The Aligarh Movement was a landmark 19th-century educational and social reform movement spearheaded by Sir Syed Ahmad Khan (1817–1898) to promote modern scientific education alongside ethical values.\n\n1. Key Milestones:\n• 1864: Scientific Society founded at Ghazipur (later shifted to Aligarh) to translate scientific and historical works.\n• 1866: Aligarh Institute Gazette started.\n• 1870: Tahzib-ul-Akhlaq (Social Reformer) journal launched to encourage rational inquiry and reform.\n• 24 May 1875: Madrasatul Uloom Musalmanan-e-Hind founded; classes began.\n• 8 January 1877: Foundation stone of Muhammadan Anglo-Oriental (MAO) College laid by Lord Lytton.\n• 1920: AMU Act passed; MAO College became Aligarh Muslim University in December 1920.\n\n2. Notable Associates & Books:\n• Associates: Nawab Mohsin-ul-Mulk, Nawab Viqar-ul-Mulk, Maulana Altaf Hussain Hali, Maulana Shibli Nomani, Maulvi Chiragh Ali.\n• Famous Works by Sir Syed: Asar-us-Sanadid (monuments of Delhi), Asbab-e-Baghawat-e-Hind (Causes of the Indian Revolt), Khutbat-e-Ahmadiya.",
+    "contentHi": "अलीगढ़ आंदोलन 19वीं सदी का एक प्रमुख शैक्षिक और सामाजिक सुधार आंदोलन था, जिसका नेतृत्व सर सैयद अहमद खान (1817–1898) ने किया।\n\n1. प्रमुख ऐतिहासिक पड़ाव:\n• 1864: गाज़ीपुर में साइंटिफिक सोसाइटी की स्थापना (बाद में अलीगढ़ स्थानांतरित)।\n• 1866: अलीगढ़ इंस्टीट्यूट गज़ट का प्रकाशन प्रारंभ।\n• 1870: 'तहज़ीब-उल-अख़लाक़' पत्रिका की शुरुआत।\n• 24 मई 1875: मदरसातुल उलूम की स्थापना।\n• 8 जनवरी 1877: लॉर्ड लिटन द्वारा एम.ए.ओ. कॉलेज की आधारशिला रखी गई।\n• 1920: एएमयू अधिनियम पारित हुआ और दिसंबर 1920 में एम.ए.ओ. कॉलेज अलीगढ़ मुस्लिम विश्वविद्यालय बना।\n\n2. प्रमुख सहयोगी और पुस्तकें:\n• सहयोगी: नवाब मोहसिन-उल-मुल्क, नवाब विकार-उल-मुल्क, मौलाना अल्ताफ हुसैन हाली, मौलाना शिबली नोमानी।\n• सर सैयद की पुस्तकें: आसार-उस-सनादीद, असबाब-ए-बग़ावत-ए-हिंद, ख़ुतबात-ए-अहमदिया।",
+    "keyPointsEn": [
+      "Scientific Society: 1864 (Ghazipur -> Aligarh)",
+      "Tahzib-ul-Akhlaq: 1870",
+      "MAO College Foundation: Jan 8, 1877",
+      "University Status (AMU Act): 1920"
+    ],
+    "keyPointsHi": [
+      "साइंटिफिक सोसाइटी: 1864",
+      "तहज़ीब-उल-अख़लाक़: 1870",
+      "एमएओ कॉलेज शिलान्यास: 8 जनवरी 1877",
+      "विश्वविद्यालय दर्जा (AMU Act): 1920"
+    ],
+    "pdfPlaceholderUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "note_science_01",
+    "subjectEn": "Science (Physics & Chemistry)",
+    "subjectHi": "विज्ञान (भौतिकी व रसायन)",
+    "titleEn": "Optics, Electricity & Chemical Equations Rapid Revision",
+    "titleHi": "प्रकाशिकी, विद्युत और रासायनिक समीकरण त्वरित रिवीजन",
+    "courseIds": ["class_ix", "class_xi", "ug_bsc", "other_programmes"],
+    "language": "EN",
+    "chapterTag": "Chapter 2 • High Yield",
+    "summaryEn": "Essential mirror/lens formulas, Ohm's law, series-parallel combinations, and types of chemical reactions for Class XI & BSc aspirants.",
+    "summaryHi": "दर्पण/लेंस सूत्र, ओम का नियम और रासायनिक अभिक्रियाओं के प्रमुख प्रकार।",
+    "contentEn": "High-Yield Formulas & Concepts for AMU Science Entrances:\n\n1. Ray Optics Basics:\n• Mirror Formula: 1/f = 1/v + 1/u (New Cartesian sign convention).\n• Lens Formula: 1/f = 1/v - 1/u; Power P = 1/f(m) in Dioptres (D).\n• Concave mirror forms real/inverted images (except when object is between Pole and Focus).\n• Convex mirror always forms a virtual, erect, and diminished image.\n\n2. Current Electricity:\n• Ohm's Law: V = I * R (at constant temperature).\n• Series Resistance: R_eq = R1 + R2 + R3 (same current).\n• Parallel Resistance: 1/R_eq = 1/R1 + 1/R2 + 1/R3 (same potential difference).\n• Electric Power: P = V*I = I^2*R = V^2/R; 1 kWh = 3.6 x 10^6 Joules.\n\n3. Chemical Reactions:\n• Oxidation: Addition of oxygen / removal of hydrogen / loss of electrons.\n• Reduction: Addition of hydrogen / removal of oxygen / gain of electrons.\n• pH Scale: <7 Acidic, =7 Neutral, >7 Basic.",
+    "contentHi": "AMU विज्ञान प्रवेश परीक्षा के लिए मुख्य सूत्र:\n\n1. प्रकाशिकी (Optics):\n• दर्पण सूत्र: 1/f = 1/v + 1/u\n• लेंस सूत्र: 1/f = 1/v - 1/u; लेंस की क्षमता P = 1/f (मीटर में), मात्रक डायोप्टर (D)।\n\n2. विद्युत (Electricity):\n• ओम का नियम: V = I × R\n• श्रेणीक्रम: R = R1 + R2; समांतर क्रम: 1/R = 1/R1 + 1/R2\n• 1 किलोवाट-घंटा (kWh) = 3.6 × 10^6 जूल।\n\n3. रासायनिक अभिक्रियाएं:\n• ऑक्सीकरण: इलेक्ट्रॉन का त्याग या ऑक्सीजन का जुड़ना।\n• pH स्केल: 7 से कम अम्लीय, 7 उदासीन, 7 से अधिक क्षारीय।",
+    "keyPointsEn": [
+      "Mirror: 1/f = 1/v + 1/u | Lens: 1/f = 1/v - 1/u",
+      "1 kWh = 3.6 x 10^6 J",
+      "Power of convex lens is positive (+D)"
+    ],
+    "keyPointsHi": [
+      "दर्पण सूत्र: 1/f = 1/v + 1/u",
+      "1 kWh = 3.6 × 10^6 जूल",
+      "उत्तल लेंस की क्षमता धनात्मक होती है"
+    ],
+    "pdfPlaceholderUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "note_maths_01",
+    "subjectEn": "Mathematics",
+    "subjectHi": "गणित",
+    "titleEn": "Number System, Algebra & Mensuration Formula Sheet",
+    "titleHi": "संख्या पद्धति, बीजगणित और क्षेत्रमिति सूत्र संग्रह",
+    "courseIds": ["class_vi", "class_ix", "class_xi", "ug_bsc", "ug_bcom"],
+    "language": "BILINGUAL",
+    "chapterTag": "Chapter 3 • Formula Bank",
+    "summaryEn": "Compact revision guide covering HCF/LCM relations, algebraic identities, quadratic roots, and 2D/3D mensuration.",
+    "summaryHi": "ल.स./म.स., बीजीय सर्वसमिकाएं, द्विघात समीकरण और क्षेत्रमिति के प्रमुख सूत्र।",
+    "contentEn": "Core Mathematical Identities & Shortcuts:\n\n1. Number Properties:\n• Product of two numbers a x b = HCF(a,b) x LCM(a,b).\n• Every prime number > 3 can be written in the form 6k ± 1.\n\n2. Quadratic Equations (ax^2 + bx + c = 0):\n• Discriminant D = b^2 - 4ac.\n• Sum of roots (α + β) = -b/a; Product of roots (αβ) = c/a.\n• D > 0: Real & distinct roots; D = 0: Real & equal; D < 0: No real roots.\n\n3. Mensuration Essentials:\n• Sphere Volume = (4/3)πr^3; Surface Area = 4πr^2.\n• Cone Volume = (1/3)πr^2h; Curved Surface Area = πrl where l = √(r^2 + h^2).\n• Cylinder Volume = πr^2h; TSA = 2πr(r + h).",
+    "contentHi": "मुख्य गणितीय सूत्र और शॉर्टकट:\n\n1. संख्या गुणधर्म:\n• दो संख्याओं का गुणनफल = म.स. (HCF) × ल.स. (LCM)।\n\n2. द्विघात समीकरण (ax² + bx + c = 0):\n• विविक्तकर D = b² - 4ac।\n• मूलों का योग (α + β) = -b/a; मूलों का गुणनफल (αβ) = c/a।\n\n3. क्षेत्रमिति:\n• गोले का आयतन = (4/3)πr³; पृष्ठीय क्षेत्रफल = 4πr²।\n• शंकु का आयतन = (1/3)πr²h; वक्र पृष्ठ = πrl।",
+    "keyPointsEn": [
+      "a × b = HCF × LCM",
+      "Sum of quadratic roots = -b/a",
+      "Cone slant height l = √(r² + h²)"
+    ],
+    "keyPointsHi": [
+      "a × b = HCF × LCM",
+      "मूलों का योग = -b/a",
+      "शंकु की तिर्यक ऊंचाई l = √(r² + h²)"
+    ],
+    "pdfPlaceholderUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "note_legal_01",
+    "subjectEn": "Legal Reasoning & Polity",
+    "subjectHi": "विधिक तर्कशक्ति व राजव्यवस्था",
+    "titleEn": "Constitutional Fundamentals & Law of Torts/Contracts Basics",
+    "titleHi": "भारतीय संविधान के मूल सिद्धांत व विधि परिचय",
+    "courseIds": ["ug_law", "ug_ba", "pg_general"],
+    "language": "EN",
+    "chapterTag": "Chapter 4 • Law Core",
+    "summaryEn": "Preamble keywords, Fundamental Rights (Articles 12–35), Writs under Article 32, and core legal maxims for BA LLB.",
+    "summaryHi": "प्रस्तावना, मौलिक अधिकार (अनुच्छेद 12–35), रिट और प्रमुख विधिक सूत्र।",
+    "contentEn": "Essential Legal & Constitutional Notes for BA LLB:\n\n1. Fundamental Rights (Part III, Articles 12–35):\n• Right to Equality (Art. 14–18)\n• Right to Freedom (Art. 19–22)\n• Right against Exploitation (Art. 23–24)\n• Right to Freedom of Religion (Art. 25–28)\n• Cultural & Educational Rights (Art. 29–30)\n• Right to Constitutional Remedies (Art. 32) — called 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar.\n\n2. Five Constitutional Writs (Art. 32 & 226):\n• Habeas Corpus (produce the body), Mandamus (command to public duty), Prohibition (forbid lower court), Certiorari (quash order), Quo Warranto (by what authority).\n\n3. Important Legal Maxims:\n• Ignorantia juris non excusat: Ignorance of law is no excuse.\n• Volenti non fit injuria: To a willing person, injury is not done.\n• Audi alteram partem: Hear the other side (Natural Justice).",
+    "contentHi": "BA LLB के लिए संवैधानिक एवं विधिक नोट्स:\n\n1. मौलिक अधिकार (भाग III, अनुच्छेद 12–35):\n• समानता का अधिकार (14–18), स्वतंत्रता (19–22), शोषण के विरुद्ध अधिकार (23–24), धार्मिक स्वतंत्रता (25–28), संवैधानिक उपचार (अनुच्छेद 32)।\n\n2. पांच प्रमुख रिट:\n• बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण, अधिकार पृच्छा।\n\n3. प्रमुख विधिक सूत्र:\n• Audi alteram partem: दूसरे पक्ष को भी सुनो (प्राकृतिक न्याय)।",
+    "keyPointsEn": [
+      "Part III (Art 12–35): Fundamental Rights",
+      "Art 32: 5 Writs by Supreme Court",
+      "Audi alteram partem: Hear the other side"
+    ],
+    "keyPointsHi": [
+      "भाग III (अनुच्छेद 12–35): मौलिक अधिकार",
+      "अनुच्छेद 32: संवैधानिक उपचार",
+      "Audi alteram partem: दोनों पक्षों की सुनवाई"
+    ],
+    "pdfPlaceholderUrl": "https://www.amucontrollerexams.com/"
+  },
+  {
+    "id": "note_english_01",
+    "subjectEn": "English Grammar & Comprehension",
+    "subjectHi": "अंग्रेज़ी व्याकरण व बोध",
+    "titleEn": "Prepositions, Subject-Verb Agreement & High-Frequency Idioms",
+    "titleHi": "Prepositions, Subject-Verb Agreement और प्रमुख मुहावरे",
+    "courseIds": ["class_vi", "class_ix", "ug_ba", "ug_bcom", "ug_bba", "ug_law"],
+    "language": "BILINGUAL",
+    "chapterTag": "Chapter 5 • Language",
+    "summaryEn": "Commonly tested grammar rules, fixed prepositions, and error-spotting strategies across all AMU School and UG exams.",
+    "summaryHi": "स्कूल व स्नातक प्रवेश परीक्षाओं में पूछे जाने वाले मुख्य अंग्रेज़ी व्याकरण नियम।",
+    "contentEn": "High-Frequency English Rules:\n\n1. Subject-Verb Agreement:\n• 'Neither/Either ... nor/or' takes a verb agreeing with the nearest subject.\n• Collective nouns (jury, committee) take singular verb when acting as one unit.\n• 'One of the + plural noun' takes a singular verb (e.g., One of the students IS absent).\n\n2. Fixed Prepositions:\n• Accused OF, Acquitted OF, Abide BY, Comply WITH, Senior TO, Prefer TO, Congratulate ON.\n\n3. Active/Passive & Direct/Indirect Tips:\n• Always identify tense first before transforming voice.\n• Modal + V1 becomes Modal + be + V3 in passive voice.",
+    "contentHi": "अंग्रेज़ी व्याकरण के महत्वपूर्ण नियम:\n\n1. Subject-Verb Agreement:\n• 'One of the + बहुवचन संज्ञा' के साथ एकवचन क्रिया (singular verb) लगती है।\n• 'Neither...nor' में क्रिया निकटतम कर्ता के अनुसार होती है।\n\n2. महत्वपूर्ण Fixed Prepositions:\n• Senior TO, Prefer TO, Accused OF, Abide BY, Congratulate ON।",
+    "keyPointsEn": [
+      "One of the + plural noun -> singular verb",
+      "Senior / Junior / Prefer -> followed by 'to'",
+      "Abide by, Comply with, Accused of"
+    ],
+    "keyPointsHi": [
+      "One of the + plural noun -> एकवचन क्रिया",
+      "Senior / Prefer के साथ 'to' का प्रयोग",
+      "Abide by, Comply with, Accused of"
+    ],
+    "pdfPlaceholderUrl": "https://www.amucontrollerexams.com/"
+  }
+]

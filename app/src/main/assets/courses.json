@@ -1,0 +1,270 @@
+[
+  {
+    "id": "class_vi",
+    "level": "SCHOOL",
+    "categoryLabelEn": "School Admissions",
+    "categoryLabelHi": "स्कूल प्रवेश",
+    "titleEn": "Class VI Entrance",
+    "titleHi": "कक्षा 6 प्रवेश परीक्षा",
+    "shortCode": "Class VI",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": true,
+    "summaryEn": "Preparation pathway for AMU Schools Class VI admission covering Languages (English, Urdu, Hindi), Mathematics, and General Science.",
+    "summaryHi": "AMU स्कूल कक्षा 6 प्रवेश की तैयारी: अंग्रेज़ी, उर्दू, हिंदी, गणित और सामान्य विज्ञान।",
+    "subjects": ["English", "Urdu / Hindi", "Mathematics", "Science"],
+    "syllabusEn": [
+      "Languages: Basic grammar, comprehension, vocabulary (English, Hindi/Urdu per NCERT Class V)",
+      "Mathematics: Number system, fractions, decimals, geometry basics, mensuration, unitary method",
+      "Science: Living things, human body, food & nutrition, matter, force, energy, environment"
+    ],
+    "syllabusHi": [
+      "भाषाएं: NCERT कक्षा 5 स्तर का व्याकरण, गद्यांश और शब्दावली (अंग्रेज़ी, हिंदी/उर्दू)",
+      "गणित: संख्या प्रणाली, भिन्न, दशमलव, ज्यामिति, क्षेत्रमिति और ऐकिक नियम",
+      "विज्ञान: सजीव जगत, मानव शरीर, भोजन व पोषण, पदार्थ, बल, ऊर्जा और पर्यावरण"
+    ],
+    "guideNoteEn": "Official test structure, interview/written rules, and age criteria must be verified from the current AMU Schools Admission Guide on amucontrollerexams.com.",
+    "guideNoteHi": "परीक्षा पैटर्न, साक्षात्कार नियम और आयु सीमा की पुष्टि नवीनतम AMU स्कूल प्रवेश गाइड (amucontrollerexams.com) से अवश्य करें।"
+  },
+  {
+    "id": "class_ix",
+    "level": "SCHOOL",
+    "categoryLabelEn": "School Admissions",
+    "categoryLabelHi": "स्कूल प्रवेश",
+    "titleEn": "Class IX Entrance",
+    "titleHi": "कक्षा 9 प्रवेश परीक्षा",
+    "shortCode": "Class IX",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": true,
+    "summaryEn": "Comprehensive preparation for AMU Class IX entrance based on NCERT Class VIII foundations in Languages, Mathematics, and Science.",
+    "summaryHi": "NCERT कक्षा 8 पर आधारित AMU कक्षा 9 प्रवेश परीक्षा की संपूर्ण तैयारी।",
+    "subjects": ["English", "Urdu / Hindi", "Mathematics", "Science"],
+    "syllabusEn": [
+      "Languages: Reading comprehension, tenses, active/passive, synonyms, Urdu & Hindi fundamentals",
+      "Mathematics: Rational numbers, linear equations, squares/cubes, algebraic identities, mensuration, data handling",
+      "Science: Crop production, microorganisms, metals/non-metals, force & pressure, light, sound, electricity"
+    ],
+    "syllabusHi": [
+      "भाषाएं: गद्यांश, काल, वाच्य, पर्यायवाची तथा उर्दू व हिंदी के मूल सिद्धांत",
+      "गणित: परिमेय संख्याएं, रैखिक समीकरण, वर्ग/घन, बीजीय सर्वसमिकाएं, क्षेत्रमिति, आंकड़े",
+      "विज्ञान: फसल उत्पादन, सूक्ष्मजीव, धातु/अधातु, बल व दाब, प्रकाश, ध्वनि, विद्युत"
+    ],
+    "guideNoteEn": "Always confirm section weightage, medium, and minimum qualifying marks in the latest official AMU School Guide.",
+    "guideNoteHi": "नवीनतम आधिकारिक AMU स्कूल प्रवेश गाइड में अंक विभाजन और न्यूनतम अर्हता की जांच जरूर करें।"
+  },
+  {
+    "id": "class_xi",
+    "level": "CLASS_XI",
+    "categoryLabelEn": "Senior Secondary & Diploma",
+    "categoryLabelHi": "सीनियर सेकेंडरी व डिप्लोमा",
+    "titleEn": "Class XI Entrance (Science / Humanities / Commerce)",
+    "titleHi": "कक्षा 11 प्रवेश (साइंस / आर्ट्स / कॉमर्स)",
+    "shortCode": "Class XI",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": true,
+    "summaryEn": "Focused preparation for AMU Senior Secondary School (Class XI) streams and Diploma in Engineering entrance tests based on Class IX–X NCERT + Indo-Islamic & GK.",
+    "summaryHi": "कक्षा 9–10 NCERT, इंडो-इस्लामिक कल्चर और सामान्य ज्ञान पर आधारित AMU कक्षा 11 प्रवेश की तैयारी।",
+    "subjects": ["Science / Social Studies", "Mathematics", "General Knowledge", "Indo-Islamic Culture"],
+    "syllabusEn": [
+      "Science Stream: NCERT Class IX & X Physics, Chemistry, Biology, and Mathematics",
+      "Humanities & Commerce Stream: NCERT Class IX & X Social Science (History, Civics, Geography, Economics) & Elementary Maths",
+      "General Knowledge & Indo-Islamic Culture: Aligarh Movement, Sir Syed Ahmad Khan, Indian history & current affairs"
+    ],
+    "syllabusHi": [
+      "साइंस स्ट्रीम: NCERT कक्षा 9 व 10 भौतिकी, रसायन, जीव विज्ञान और गणित",
+      "आर्ट्स व कॉमर्स स्ट्रीम: NCERT कक्षा 9 व 10 सामाजिक विज्ञान (इतिहास, नागरिक शास्त्र, भूगोल, अर्थशास्त्र) और प्रारंभिक गणित",
+      "सामान्य ज्ञान व इंडो-इस्लामिक कल्चर: अलीगढ़ आंदोलन, सर सैयद अहमद खान, भारतीय इतिहास व समसामयिकी"
+    ],
+    "guideNoteEn": "Science & Diploma in Engineering often share common entrance frameworks in AMU guides; verify stream-specific rules on amucontrollerexams.com.",
+    "guideNoteHi": "साइंस और डिप्लोमा इन इंजीनियरिंग की प्रवेश प्रक्रिया की नवीनतम जानकारी आधिकारिक वेबसाइट से सत्यापित करें।"
+  },
+  {
+    "id": "ug_ba",
+    "level": "UG",
+    "categoryLabelEn": "Undergraduate (UG)",
+    "categoryLabelHi": "स्नातक (UG)",
+    "titleEn": "BA (Hons) Preparation",
+    "titleHi": "BA (ऑनर्स) प्रवेश तैयारी",
+    "shortCode": "BA (Hons)",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": true,
+    "summaryEn": "Target AMU Faculty of Arts & Social Sciences BA (Hons) entrance with English, Indo-Islamic Culture, General Awareness, and Reasoning.",
+    "summaryHi": "AMU BA (ऑनर्स) प्रवेश के लिए अंग्रेज़ी, इंडो-इस्लामिक कल्चर, सामान्य जागरूकता और रीजनिंग की तैयारी।",
+    "subjects": ["English", "Indo-Islamic Culture", "General Awareness", "Reasoning & Intelligence"],
+    "syllabusEn": [
+      "English: Comprehension, grammar, idioms, vocabulary, sentence correction",
+      "Indo-Islamic Culture & Aligarh Movement: Foundations, personalities, historical milestones",
+      "General Awareness & Current Affairs: Indian polity, geography, economy, culture, awards",
+      "Reasoning & Intelligence: Series, analogy, coding-decoding, syllogism, blood relations"
+    ],
+    "syllabusHi": [
+      "अंग्रेज़ी: गद्यांश, व्याकरण, मुहावरे, शब्दावली, वाक्य सुधार",
+      "इंडो-इस्लामिक कल्चर व अलीगढ़ आंदोलन: प्रमुख व्यक्तित्व, ऐतिहासिक पड़ाव",
+      "सामान्य जागरूकता: भारतीय राजव्यवस्था, भूगोल, अर्थव्यवस्था, संस्कृति",
+      "रीजनिंग: श्रृंखला, सादृश्य, कोडिंग-डिकोडिंग, न्याय निगमन"
+    ],
+    "guideNoteEn": "Check whether specific BA (Hons) subjects fall under AMU Entrance Test or CUET-UG as notified in the current academic session guide.",
+    "guideNoteHi": "वर्तमान सत्र में कौन से BA विषय AMU टेस्ट या CUET-UG के अंतर्गत हैं, इसकी पुष्टि आधिकारिक गाइड से करें।"
+  },
+  {
+    "id": "ug_bsc",
+    "level": "UG",
+    "categoryLabelEn": "Undergraduate (UG)",
+    "categoryLabelHi": "स्नातक (UG)",
+    "titleEn": "BSc (Hons) Preparation",
+    "titleHi": "BSc (ऑनर्स) प्रवेश तैयारी",
+    "shortCode": "BSc (Hons)",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": true,
+    "summaryEn": "Master Class XI–XII NCERT Physics, Chemistry, Mathematics/Biology, and English for AMU BSc (Hons) admission.",
+    "summaryHi": "AMU BSc (ऑनर्स) के लिए कक्षा 11–12 NCERT भौतिकी, रसायन, गणित/जीव विज्ञान और अंग्रेज़ी की तैयारी।",
+    "subjects": ["English", "Chemistry", "Physics", "Mathematics / Biology"],
+    "syllabusEn": [
+      "English: Comprehension and usage fundamentals",
+      "Physics: Mechanics, thermodynamics, electrostatics, optics, modern physics (Class XI–XII)",
+      "Chemistry: Physical, organic, and inorganic chemistry core concepts",
+      "Mathematics / Biology: Calculus, algebra, vectors OR Botany & Zoology per subject choice"
+    ],
+    "syllabusHi": [
+      "अंग्रेज़ी: गद्यांश और व्याकरण के मूल सिद्धांत",
+      "भौतिकी: यांत्रिकी, ऊष्मागतिकी, स्थिरवैद्युतिकी, प्रकाशिकी, आधुनिक भौतिकी",
+      "रसायन विज्ञान: भौतिक, कार्बनिक और अकार्बनिक रसायन",
+      "गणित / जीव विज्ञान: कलन, बीजगणित, सदिश अथवा वनस्पति व जंतु विज्ञान"
+    ],
+    "guideNoteEn": "Verify subject combinations (PCM / PCB / Home Science) and departmental test updates in the official AMU Admission Guide.",
+    "guideNoteHi": "विषय संयोजन (PCM / PCB) और परीक्षा पैटर्न की पुष्टि आधिकारिक AMU गाइड से करें।"
+  },
+  {
+    "id": "ug_bcom",
+    "level": "UG",
+    "categoryLabelEn": "Undergraduate (UG)",
+    "categoryLabelHi": "स्नातक (UG)",
+    "titleEn": "BCom (Hons) Preparation",
+    "titleHi": "BCom (ऑनर्स) प्रवेश तैयारी",
+    "shortCode": "BCom (Hons)",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": false,
+    "summaryEn": "Structured preparation covering Accountancy, Business Studies, Economics, Elementary Maths/Statistics, Reasoning, and English.",
+    "summaryHi": "लेखाशास्त्र, व्यावसायिक अध्ययन, अर्थशास्त्र, सांख्यिकी, रीजनिंग और अंग्रेज़ी की तैयारी।",
+    "subjects": ["English", "Accountancy", "Business Studies", "Economics & Reasoning"],
+    "syllabusEn": [
+      "Accountancy: Financial accounting, partnership, company accounts, financial statements",
+      "Business Studies & Management: Principles of management, business environment, marketing",
+      "Economics: Microeconomics, Indian economic development, banking & money",
+      "English, Elementary Maths & Reasoning: Data interpretation, percentages, grammar"
+    ],
+    "syllabusHi": [
+      "लेखाशास्त्र: वित्तीय लेखांकन, साझेदारी, कंपनी खाते, वित्तीय विवरण",
+      "व्यावसायिक अध्ययन: प्रबंधन सिद्धांत, व्यावसायिक वातावरण, विपणन",
+      "अर्थशास्त्र: व्यष्टि अर्थशास्त्र, भारतीय अर्थव्यवस्था, बैंकिंग",
+      "अंग्रेज़ी, गणित व रीजनिंग: आंकड़ों की व्याख्या, प्रतिशत, व्याकरण"
+    ],
+    "guideNoteEn": "Check section-wise marks distribution and eligibility percentage in the latest AMU Faculty of Commerce notice.",
+    "guideNoteHi": "नवीनतम वाणिज्य संकाय सूचना में अनुभागवार अंक और पात्रता प्रतिशत अवश्य जांचें।"
+  },
+  {
+    "id": "ug_bba",
+    "level": "UG",
+    "categoryLabelEn": "Undergraduate (UG)",
+    "categoryLabelHi": "स्नातक (UG)",
+    "titleEn": "BBA Preparation",
+    "titleHi": "BBA प्रवेश तैयारी",
+    "shortCode": "BBA",
+    "verificationStatus": "VERIFY_LATEST_GUIDE",
+    "popular": false,
+    "summaryEn": "Management & aptitude preparation (Verbal Ability, Quantitative Aptitude, Logical Reasoning, General & Business Awareness). Note: Confirm current BBA offering/centre availability in official AMU guide.",
+    "summaryHi": "प्रबंधन और एप्टीट्यूड तैयारी। नोट: वर्तमान सत्र में AMU की आधिकारिक गाइड में BBA कोर्स की उपलब्धता अवश्य जांचें।",
+    "subjects": ["English & Verbal", "Quantitative Aptitude", "Logical Reasoning", "Business Awareness"],
+    "syllabusEn": [
+      "Notice: Before applying, verify whether BBA / B.Voc / Management UG programmes are active in the current year's AMU Guide to Admissions",
+      "Verbal Ability & Reading Comprehension",
+      "Quantitative Aptitude & Data Interpretation",
+      "Logical Reasoning & Business General Knowledge"
+    ],
+    "syllabusHi": [
+      "महत्वपूर्ण: आवेदन से पहले नवीनतम AMU गाइड में BBA / प्रबंधन स्नातक पाठ्यक्रम की उपलब्धता सत्यापित करें",
+      "शाब्दिक क्षमता और पठन बोध",
+      "मात्रात्मक अभिरुचि और डेटा व्याख्या",
+      "तार्किक तर्कशक्ति और व्यावसायिक सामान्य ज्ञान"
+    ],
+    "guideNoteEn": "UNVERIFIED FOR CURRENT SESSION UNTIL CONFIRMED: Check amucontrollerexams.com Guide to Admissions for exact BBA intake, campus/centre, or CUET applicability.",
+    "guideNoteHi": "सत्र के अनुसार स्थिति परिवर्तनीय हो सकती है—नवीनतम आधिकारिक AMU गाइड से कोर्स की पुष्टि अवश्य करें।"
+  },
+  {
+    "id": "ug_law",
+    "level": "UG",
+    "categoryLabelEn": "Undergraduate (UG) • Law",
+    "categoryLabelHi": "स्नातक (UG) • विधि",
+    "titleEn": "BA LLB (Hons) Law Preparation",
+    "titleHi": "BA LLB (ऑनर्स) विधि तैयारी",
+    "shortCode": "BA LLB",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": true,
+    "summaryEn": "Focused preparation for AMU Faculty of Law 5-Year Integrated BA LLB covering Legal Reasoning, Current Affairs/GK, and English Proficiency.",
+    "summaryHi": "AMU विधि संकाय के 5-वर्षीय BA LLB कोर्स के लिए लीगल रीजनिंग, सामान्य ज्ञान और अंग्रेज़ी की तैयारी।",
+    "subjects": ["Legal Reasoning", "Current Affairs & GK", "English Proficiency", "Logical Reasoning"],
+    "syllabusEn": [
+      "Proficiency in English: Passages, legal vocabulary, grammar, verbal reasoning",
+      "Current Affairs & General Knowledge: Constitutional polity, landmark governance updates, Indian & world affairs",
+      "Reasoning & Aptitude: Legal principle-fact application, logical deduction, critical reasoning"
+    ],
+    "syllabusHi": [
+      "अंग्रेज़ी दक्षता: गद्यांश, विधिक शब्दावली, व्याकरण और शाब्दिक तर्क",
+      "समसामयिकी व सामान्य ज्ञान: संवैधानिक राजव्यवस्था, प्रमुख घटनाक्रम",
+      "रीजनिंग व एप्टीट्यूड: विधिक सिद्धांत-तथ्य अनुप्रयोग, तार्किक निष्कर्ष"
+    ],
+    "guideNoteEn": "Verify Aligarh Main Campus and AMU Centres (Malappuram / Murshidabad) seat availability and test pattern in the official guide.",
+    "guideNoteHi": "अलीगढ़ मुख्य परिसर व अन्य केंद्रों की सीटों और पैटर्न की पुष्टि आधिकारिक गाइड से करें।"
+  },
+  {
+    "id": "pg_general",
+    "level": "PG",
+    "categoryLabelEn": "Postgraduate (PG)",
+    "categoryLabelHi": "स्नातकोत्तर (PG)",
+    "titleEn": "Postgraduate Entrance (MA / MSc / MCom / MBA / LLM)",
+    "titleHi": "स्नातकोत्तर प्रवेश (MA / MSc / MCom / MBA / LLM)",
+    "shortCode": "PG Courses",
+    "verificationStatus": "VERIFIED_PATHWAY",
+    "popular": false,
+    "summaryEn": "Departmental and combined PG entrance preparation strategies covering core graduation syllabus, research aptitude, and analytical skills.",
+    "summaryHi": "स्नातक स्तर के मुख्य पाठ्यक्रम, विश्लेषण क्षमता और विभागीय प्रवेश परीक्षा की तैयारी।",
+    "subjects": ["Subject Core (UG Level)", "Analytical Reasoning", "Research & GK", "English"],
+    "syllabusEn": [
+      "MA / MSc / MCom: Core undergraduate syllabus of the respective AMU department",
+      "MBA / MBA (IB / Islamic Banking): Verbal ability, DI/Quant, Reasoning, General Awareness (verify CAT vs AMU Departmental Test rules)",
+      "LLM: Constitutional Law, Jurisprudence, Contract, Torts, Criminal Law, International Law"
+    ],
+    "syllabusHi": [
+      "MA / MSc / MCom: संबंधित विभाग के स्नातक स्तर का मुख्य पाठ्यक्रम",
+      "MBA: वर्बल एबिलिटी, डेटा इंटरप्रिटेशन, रीजनिंग और सामान्य जागरूकता",
+      "LLM: संवैधानिक विधि, विधिशास्त्र, संविदा, अपकृत्य, आपराधिक और अंतर्राष्ट्रीय विधि"
+    ],
+    "guideNoteEn": "PG programmes have distinct departmental syllabi and eligibility criteria; download the exact syllabus PDF from amucontrollerexams.com.",
+    "guideNoteHi": "प्रत्येक PG कोर्स का पाठ्यक्रम अलग होता है; सटीक सिलेबस amucontrollerexams.com से डाउनलोड करें।"
+  },
+  {
+    "id": "other_programmes",
+    "level": "OTHER",
+    "categoryLabelEn": "Other Programmes",
+    "categoryLabelHi": "अन्य पाठ्यक्रम",
+    "titleEn": "B.Tech / B.Arch / B.Ed / Paramedical & Diploma",
+    "titleHi": "B.Tech / B.Arch / B.Ed / पैरामेडिकल व डिप्लोमा",
+    "shortCode": "Other Tech & Prof.",
+    "verificationStatus": "VERIFY_LATEST_GUIDE",
+    "popular": false,
+    "summaryEn": "Preparation overview for AMU engineering, architecture, education, and allied health programmes. Verify JEE Main / AMUEEE / CUET / Departmental test applicability per year.",
+    "summaryHi": "इंजीनियरिंग, आर्किटेक्चर, शिक्षा और पैरामेडिकल पाठ्यक्रमों की तैयारी मार्गदर्शिका। वार्षिक गाइड से परीक्षा माध्यम की पुष्टि करें।",
+    "subjects": ["Physics & Chemistry", "Mathematics / Aptitude", "Teaching Aptitude (B.Ed)", "General Awareness"],
+    "syllabusEn": [
+      "B.Tech / B.Arch: Physics, Chemistry, Mathematics (verify whether admission is via AMUEEE or JEE Main in current session)",
+      "B.Ed: Reasoning, General English, Teaching Aptitude, Current Educational Affairs",
+      "Paramedical / Diploma / Bridge Courses: Relevant Class XII / X science & domain fundamentals"
+    ],
+    "syllabusHi": [
+      "B.Tech / B.Arch: भौतिकी, रसायन, गणित (AMUEEE या JEE Main की स्थिति आधिकारिक गाइड से जांचें)",
+      "B.Ed: रीजनिंग, सामान्य अंग्रेज़ी, शिक्षण अभिरुचि और शैक्षिक समसामयिकी",
+      "पैरामेडिकल / डिप्लोमा: कक्षा 10/12 विज्ञान व संबंधित विषय"
+    ],
+    "guideNoteEn": "Admission modes (AMUEEE vs national tests like JEE/NEET/CUET) are governed strictly by the official AMU Guide for the respective year.",
+    "guideNoteHi": "प्रवेश परीक्षा का माध्यम (AMUEEE / JEE / CUET) आधिकारिक वार्षिक AMU गाइड के अनुसार तय होता है।"
+  }
+]

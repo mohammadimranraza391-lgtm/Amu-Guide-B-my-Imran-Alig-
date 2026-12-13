@@ -1,0 +1,454 @@
+[
+  {
+    "id": "mock_class_xi",
+    "courseId": "class_xi",
+    "titleEn": "Class XI Science & Indo-Islamic Practice Test",
+    "titleHi": "कक्षा 11 साइंस व इंडो-इस्लामिक अभ्यास टेस्ट",
+    "levelLabel": "Class XI",
+    "durationMinutes": 10,
+    "isDemo": true,
+    "descriptionEn": "Original DEMO questions covering Physics, Chemistry, Maths, GK, and Indo-Islamic Culture.",
+    "descriptionHi": "भौतिकी, रसायन, गणित, सामान्य ज्ञान और इंडो-इस्लामिक कल्चर के मूल DEMO प्रश्न।",
+    "questions": [
+      {
+        "id": "xi_q1",
+        "subjectEn": "Indo-Islamic Culture",
+        "subjectHi": "इंडो-इस्लामिक कल्चर",
+        "questionEn": "[DEMO] In which year did Sir Syed Ahmad Khan establish the Scientific Society at Ghazipur?",
+        "questionHi": "[DEMO] सर सैयद अहमद खान ने गाज़ीपुर में साइंटिफिक सोसाइटी की स्थापना किस वर्ष की थी?",
+        "optionsEn": ["1857", "1864", "1875", "1886"],
+        "optionsHi": ["1857", "1864", "1875", "1886"],
+        "correctIndex": 1,
+        "explanationEn": "Sir Syed Ahmad Khan established the Scientific Society in 1864 at Ghazipur to translate modern scientific and historical texts; it was later shifted to Aligarh.",
+        "explanationHi": "सर सैयद अहमद खान ने 1864 में गाज़ीपुर में साइंटिफिक सोसाइटी की स्थापना की, जिसे बाद में अलीगढ़ स्थानांतरित किया गया।"
+      },
+      {
+        "id": "xi_q2",
+        "subjectEn": "Physics",
+        "subjectHi": "भौतिकी",
+        "questionEn": "[DEMO] The power of a convex lens of focal length 25 cm in air is:",
+        "questionHi": "[DEMO] 25 सेमी फोकस दूरी वाले उत्तल लेंस की क्षमता (Power) क्या होगी?",
+        "optionsEn": ["+2.5 D", "-4.0 D", "+4.0 D", "+0.25 D"],
+        "optionsHi": ["+2.5 D", "-4.0 D", "+4.0 D", "+0.25 D"],
+        "correctIndex": 2,
+        "explanationEn": "Power P = 1 / f(in metres). Here f = +0.25 m, so P = 1 / 0.25 = +4.0 Dioptres.",
+        "explanationHi": "क्षमता P = 1 / f (मीटर में)। यहां f = +0.25 मी, अतः P = 1 / 0.25 = +4.0 डायोप्टर।"
+      },
+      {
+        "id": "xi_q3",
+        "subjectEn": "Chemistry",
+        "subjectHi": "रसायन विज्ञान",
+        "questionEn": "[DEMO] Which gas is evolved when dilute hydrochloric acid reacts with zinc granules?",
+        "questionHi": "[DEMO] तनु हाइड्रोक्लोरिक अम्ल की जिंक के दानों से अभिक्रिया करने पर कौन सी गैस निकलती है?",
+        "optionsEn": ["Oxygen", "Hydrogen", "Carbon dioxide", "Chlorine"],
+        "optionsHi": ["ऑक्सीजन", "हाइड्रोजन", "कार्बन डाइऑक्साइड", "क्लोरीन"],
+        "correctIndex": 1,
+        "explanationEn": "Zn(s) + 2HCl(aq) -> ZnCl2(aq) + H2(g). Active metals react with dilute acids to liberate hydrogen gas.",
+        "explanationHi": "Zn + 2HCl -> ZnCl2 + H2। सक्रिय धातुएं तनु अम्ल से अभिक्रिया करके हाइड्रोजन गैस मुक्त करती हैं।"
+      },
+      {
+        "id": "xi_q4",
+        "subjectEn": "Mathematics",
+        "subjectHi": "गणित",
+        "questionEn": "[DEMO] If the sum and product of the roots of a quadratic equation are 5 and 6 respectively, the equation is:",
+        "questionHi": "[DEMO] यदि किसी द्विघात समीकरण के मूलों का योग 5 और गुणनफल 6 है, तो समीकरण होगा:",
+        "optionsEn": ["x² + 5x + 6 = 0", "x² - 5x + 6 = 0", "x² - 6x + 5 = 0", "x² + 6x - 5 = 0"],
+        "optionsHi": ["x² + 5x + 6 = 0", "x² - 5x + 6 = 0", "x² - 6x + 5 = 0", "x² + 6x - 5 = 0"],
+        "correctIndex": 1,
+        "explanationEn": "Standard form: x² - (sum of roots)x + (product of roots) = 0 -> x² - 5x + 6 = 0.",
+        "explanationHi": "मानक सूत्र: x² - (मूलों का योग)x + (मूलों का गुणनफल) = 0 -> x² - 5x + 6 = 0।"
+      },
+      {
+        "id": "xi_q5",
+        "subjectEn": "Biology",
+        "subjectHi": "जीव विज्ञान",
+        "questionEn": "[DEMO] Which organelle is responsible for synthesizing ATP during aerobic respiration?",
+        "questionHi": "[DEMO] वायवीय श्वसन के दौरान ATP के संश्लेषण के लिए कौन सा कोशिकांग उत्तरदायी है?",
+        "optionsEn": ["Golgi apparatus", "Ribosome", "Mitochondria", "Lysosome"],
+        "optionsHi": ["गॉल्जीकाय", "राइबोसोम", "माइटोकॉन्ड्रिया", "लाइसोसोम"],
+        "correctIndex": 2,
+        "explanationEn": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP), hence called the powerhouse of the cell.",
+        "explanationHi": "माइटोकॉन्ड्रिया कोशिका के लिए ATP ऊर्जा का निर्माण करते हैं, इसलिए इन्हें कोशिका का ऊर्जा घर कहा जाता है।"
+      },
+      {
+        "id": "xi_q6",
+        "subjectEn": "General Knowledge",
+        "subjectHi": "सामान्य ज्ञान",
+        "questionEn": "[DEMO] Who founded the journal 'Tahzib-ul-Akhlaq' in 1870?",
+        "questionHi": "[DEMO] 1870 में 'तहज़ीब-उल-अख़लाक़' पत्रिका किसने शुरू की थी?",
+        "optionsEn": ["Maulana Abul Kalam Azad", "Sir Syed Ahmad Khan", "Altaf Hussain Hali", "Shibli Nomani"],
+        "optionsHi": ["मौलाना अबुल कलाम आज़ाद", "सर सैयद अहमद खान", "अल्ताफ हुसैन हाली", "शिबली नोमानी"],
+        "correctIndex": 1,
+        "explanationEn": "Sir Syed Ahmad Khan started Tahzib-ul-Akhlaq in 1870 to foster social reform and modern scientific thinking.",
+        "explanationHi": "सर सैयद अहमद खान ने सामाजिक सुधार और वैज्ञानिक दृष्टिकोण के प्रसार हेतु 1870 में यह पत्रिका शुरू की।"
+      }
+    ]
+  },
+  {
+    "id": "mock_ug_ba",
+    "courseId": "ug_ba",
+    "titleEn": "BA (Hons) English, GK & Indo-Islamic Practice Test",
+    "titleHi": "BA (ऑनर्स) अंग्रेज़ी, GK व इंडो-इस्लामिक टेस्ट",
+    "levelLabel": "Undergraduate • BA",
+    "durationMinutes": 10,
+    "isDemo": true,
+    "descriptionEn": "Original DEMO MCQs for BA (Hons) aspirants testing English grammar, Reasoning, Indian Polity, and Aligarh history.",
+    "descriptionHi": "BA (ऑनर्स) अभ्यर्थियों के लिए अंग्रेज़ी, रीजनिंग, राजव्यवस्था और अलीगढ़ इतिहास के मूल DEMO प्रश्न।",
+    "questions": [
+      {
+        "id": "ba_q1",
+        "subjectEn": "English",
+        "subjectHi": "अंग्रेज़ी",
+        "questionEn": "[DEMO] Choose the grammatically correct sentence:",
+        "questionHi": "[DEMO] व्याकरण की दृष्टि से सही वाक्य चुनें:",
+        "optionsEn": [
+          "One of my friend are living in Aligarh.",
+          "One of my friends is living in Aligarh.",
+          "One of my friends are living in Aligarh.",
+          "One of my friend is live in Aligarh."
+        ],
+        "optionsHi": [
+          "One of my friend are living in Aligarh.",
+          "One of my friends is living in Aligarh.",
+          "One of my friends are living in Aligarh.",
+          "One of my friend is live in Aligarh."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The structure 'One of + plural noun' takes a singular verb ('is living').",
+        "explanationHi": "'One of + बहुवचन संज्ञा (friends)' के साथ एकवचन क्रिया ('is living') का प्रयोग होता है।"
+      },
+      {
+        "id": "ba_q2",
+        "subjectEn": "Indo-Islamic Culture",
+        "subjectHi": "इंडो-इस्लामिक कल्चर",
+        "questionEn": "[DEMO] Who was the first Vice-Chancellor of Aligarh Muslim University in 1920?",
+        "questionHi": "[DEMO] 1920 में अलीगढ़ मुस्लिम विश्वविद्यालय के प्रथम कुलपति (Vice-Chancellor) कौन थे?",
+        "optionsEn": [
+          "Sir Syed Ahmad Khan",
+          "Raja Mahmudabad (Muhammad Ali Muhammad Khan)",
+          "Dr. Zakir Husain",
+          "Nawab Mohsin-ul-Mulk"
+        ],
+        "optionsHi": [
+          "सर सैयद अहमद खान",
+          "राजा महमूदाबाद (मुहम्मद अली मुहम्मद खान)",
+          "डॉ. ज़ाकिर हुसैन",
+          "नवाब मोहसिन-उल-मुल्क"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Raja Muhammad Ali Muhammad Khan of Mahmudabad became the first Vice-Chancellor when AMU was incorporated in December 1920 (with Begum Sultan Jahan of Bhopal as the first Chancellor).",
+        "explanationHi": "1920 में AMU की स्थापना पर महमूदाबाद के राजा मुहम्मद अली मुहम्मद खान प्रथम कुलपति बने।"
+      },
+      {
+        "id": "ba_q3",
+        "subjectEn": "General Awareness",
+        "subjectHi": "सामान्य जागरूकता",
+        "questionEn": "[DEMO] Which Article of the Indian Constitution deals with the Right to Constitutional Remedies?",
+        "questionHi": "[DEMO] भारतीय संविधान का कौन सा अनुच्छेद संवैधानिक उपचारों के अधिकार से संबंधित है?",
+        "optionsEn": ["Article 14", "Article 19", "Article 21", "Article 32"],
+        "optionsHi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
+        "correctIndex": 3,
+        "explanationEn": "Article 32 empowers citizens to approach the Supreme Court directly for enforcement of Fundamental Rights.",
+        "explanationHi": "अनुच्छेद 32 नागरिकों को मौलिक अधिकारों के प्रवर्तन के लिए सीधे सर्वोच्च न्यायालय जाने का अधिकार देता है।"
+      },
+      {
+        "id": "ba_q4",
+        "subjectEn": "Reasoning",
+        "subjectHi": "रीजनिंग",
+        "questionEn": "[DEMO] Find the next number in the series: 3, 8, 15, 24, 35, ?",
+        "questionHi": "[DEMO] श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 8, 15, 24, 35, ?",
+        "optionsEn": ["44", "46", "48", "50"],
+        "optionsHi": ["44", "46", "48", "50"],
+        "correctIndex": 2,
+        "explanationEn": "Differences increase by 2: +5, +7, +9, +11, so next is +13 -> 35 + 13 = 48 (also n² - 1 for n = 2..7).",
+        "explanationHi": "अंतर क्रमशः +5, +7, +9, +11 बढ़ रहा है; अगला अंतर +13 होगा: 35 + 13 = 48।"
+      },
+      {
+        "id": "ba_q5",
+        "subjectEn": "Indo-Islamic Culture",
+        "subjectHi": "इंडो-इस्लामिक कल्चर",
+        "questionEn": "[DEMO] 'Asar-us-Sanadid', an illustrated work on Delhi's monuments, was authored by:",
+        "questionHi": "[DEMO] दिल्ली के स्मारकों पर आधारित प्रसिद्ध पुस्तक 'आसार-उस-सनादीद' के लेखक कौन हैं?",
+        "optionsEn": ["Mirza Ghalib", "Sir Syed Ahmad Khan", "Maulana Hali", "Allama Iqbal"],
+        "optionsHi": ["मिर्ज़ा ग़ालिब", "सर सैयद अहमद खान", "मौलाना हाली", "अल्लामा इक़बाल"],
+        "correctIndex": 1,
+        "explanationEn": "Sir Syed Ahmad Khan published Asar-us-Sanadid in 1847, documenting historical architecture of Delhi.",
+        "explanationHi": "सर सैयद अहमद खान ने 1847 में दिल्ली की ऐतिहासिक इमारतों पर 'आसार-उस-सनादीद' प्रकाशित की।"
+      }
+    ]
+  },
+  {
+    "id": "mock_ug_law",
+    "courseId": "ug_law",
+    "titleEn": "BA LLB Legal Reasoning & Current Affairs Test",
+    "titleHi": "BA LLB विधिक तर्कशक्ति व सामान्य ज्ञान टेस्ट",
+    "levelLabel": "Law • BA LLB",
+    "durationMinutes": 10,
+    "isDemo": true,
+    "descriptionEn": "Original DEMO questions covering legal maxims, principle-fact application, constitutional law, and English.",
+    "descriptionHi": "BA LLB अभ्यर्थियों के लिए विधिक सूत्र, सिद्धांत-तथ्य और संवैधानिक ज्ञान के मूल DEMO प्रश्न।",
+    "questions": [
+      {
+        "id": "law_q1",
+        "subjectEn": "Legal Reasoning",
+        "subjectHi": "विधिक तर्कशक्ति",
+        "questionEn": "[DEMO] Principle: Nothing is an offence which is done by a child under seven years of age. Fact: Aarav, aged 6 years, throws a stone that breaks a neighbour's window. Is Aarav guilty of an offence?",
+        "questionHi": "[DEMO] सिद्धांत: सात वर्ष से कम आयु के बच्चे द्वारा किया गया कोई कार्य अपराध नहीं है। तथ्य: 6 वर्षीय आरव ने पत्थर फेंककर पड़ोसी की खिड़की तोड़ दी। क्या आरव दोषी है?",
+        "optionsEn": [
+          "Yes, because property was damaged",
+          "No, because he is below seven years of age",
+          "Yes, if he intended to break the glass",
+          "No, only if the neighbour forgives him"
+        ],
+        "optionsHi": [
+          "हाँ, क्योंकि संपत्ति को नुकसान हुआ",
+          "नहीं, क्योंकि वह सात वर्ष से कम आयु का है",
+          "हाँ, यदि उसका इरादा कांच तोड़ने का था",
+          "नहीं, केवल यदि पड़ोसी माफ कर दे"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Under the principle (doli incapax), a child under 7 years enjoys absolute immunity from criminal liability.",
+        "explanationHi": "दिए गए सिद्धांत (doli incapax) के अनुसार 7 वर्ष से कम आयु के बच्चे को पूर्ण विधिक उन्मुक्ति प्राप्त है।"
+      },
+      {
+        "id": "law_q2",
+        "subjectEn": "Legal Maxims",
+        "subjectHi": "विधिक सूत्र",
+        "questionEn": "[DEMO] What does the legal maxim 'Audi alteram partem' mean?",
+        "questionHi": "[DEMO] विधिक सूत्र 'Audi alteram partem' का क्या अर्थ है?",
+        "optionsEn": [
+          "Let the buyer beware",
+          "Hear the other side",
+          "No one can be a judge in his own cause",
+          "Damage without legal injury"
+        ],
+        "optionsHi": [
+          "क्रेता सावधान रहे",
+          "दूसरे पक्ष को भी सुनो",
+          "कोई अपने मामले में स्वयं न्यायाधीश नहीं हो सकता",
+          "विधिक क्षति के बिना नुकसान"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "'Audi alteram partem' is a core pillar of Natural Justice meaning every party must be given a fair opportunity to be heard.",
+        "explanationHi": "'Audi alteram partem' प्राकृतिक न्याय का मुख्य सिद्धांत है जिसका अर्थ है—दूसरे पक्ष को भी सुनवाई का अवसर देना।"
+      },
+      {
+        "id": "law_q3",
+        "subjectEn": "Constitutional Law",
+        "subjectHi": "संवैधानिक विधि",
+        "questionEn": "[DEMO] Which writ is issued by a court to inquire into the legality of a person's claim to a public office?",
+        "questionHi": "[DEMO] किसी व्यक्ति के सार्वजनिक पद पर दावे की वैधता जांचने के लिए न्यायालय कौन सी रिट जारी करता है?",
+        "optionsEn": ["Habeas Corpus", "Mandamus", "Quo Warranto", "Certiorari"],
+        "optionsHi": ["बंदी प्रत्यक्षीकरण", "परमादेश", "अधिकार पृच्छा (Quo Warranto)", "उत्प्रेषण"],
+        "correctIndex": 2,
+        "explanationEn": "Quo Warranto literally means 'by what authority/warrant', questioning unauthorized occupation of a public office.",
+        "explanationHi": "Quo Warranto (अधिकार पृच्छा) का अर्थ है 'किस अधिकार से'—यह सार्वजनिक पद की वैधता जांचने हेतु जारी होती है।"
+      },
+      {
+        "id": "law_q4",
+        "subjectEn": "English",
+        "subjectHi": "अंग्रेज़ी",
+        "questionEn": "[DEMO] Choose the correct preposition: The accused was finally acquitted ___ all charges.",
+        "questionHi": "[DEMO] सही preposition चुनें: The accused was finally acquitted ___ all charges.",
+        "optionsEn": ["from", "with", "of", "by"],
+        "optionsHi": ["from", "with", "of", "by"],
+        "correctIndex": 2,
+        "explanationEn": "The verb 'acquit' is always followed by the preposition 'of' when referring to charges.",
+        "explanationHi": "'Acquitted' के साथ आरोपों के संदर्भ में सदैव 'of' का प्रयोग होता है।"
+      }
+    ]
+  },
+  {
+    "id": "mock_class_vi",
+    "courseId": "class_vi",
+    "titleEn": "Class VI Foundation Practice Test",
+    "titleHi": "कक्षा 6 फाउंडेशन अभ्यास टेस्ट",
+    "levelLabel": "Class VI",
+    "durationMinutes": 8,
+    "isDemo": true,
+    "descriptionEn": "Original DEMO questions at NCERT Class V level across Maths, Science, and English.",
+    "descriptionHi": "NCERT कक्षा 5 स्तर पर आधारित गणित, विज्ञान और अंग्रेज़ी के मूल DEMO प्रश्न।",
+    "questions": [
+      {
+        "id": "vi_q1",
+        "subjectEn": "Mathematics",
+        "subjectHi": "गणित",
+        "questionEn": "[DEMO] What is the perimeter of a square whose area is 64 sq cm?",
+        "questionHi": "[DEMO] उस वर्ग का परिमाप क्या होगा जिसका क्षेत्रफल 64 वर्ग सेमी है?",
+        "optionsEn": ["16 cm", "24 cm", "32 cm", "64 cm"],
+        "optionsHi": ["16 सेमी", "24 सेमी", "32 सेमी", "64 सेमी"],
+        "correctIndex": 2,
+        "explanationEn": "Side = √64 = 8 cm. Perimeter = 4 × side = 4 × 8 = 32 cm.",
+        "explanationHi": "भुजा = √64 = 8 सेमी। परिमाप = 4 × 8 = 32 सेमी।"
+      },
+      {
+        "id": "vi_q2",
+        "subjectEn": "Science",
+        "subjectHi": "विज्ञान",
+        "questionEn": "[DEMO] Deficiency of Vitamin C causes which disease?",
+        "questionHi": "[DEMO] विटामिन C की कमी से कौन सा रोग होता है?",
+        "optionsEn": ["Rickets", "Scurvy", "Beriberi", "Goitre"],
+        "optionsHi": ["रिकेट्स", "स्कर्वी", "बेरीबेरी", "घेंघा"],
+        "correctIndex": 1,
+        "explanationEn": "Vitamin C deficiency leads to bleeding gums and Scurvy.",
+        "explanationHi": "विटामिन C की कमी से स्कर्वी रोग होता है जिसमें मसूड़ों से खून आता है।"
+      },
+      {
+        "id": "vi_q3",
+        "subjectEn": "English",
+        "subjectHi": "अंग्रेज़ी",
+        "questionEn": "[DEMO] Identify the synonym of 'COURAGE':",
+        "questionHi": "[DEMO] 'COURAGE' का समानार्थी शब्द (Synonym) चुनें:",
+        "optionsEn": ["Fear", "Bravery", "Laziness", "Anger"],
+        "optionsHi": ["Fear", "Bravery", "Laziness", "Anger"],
+        "correctIndex": 1,
+        "explanationEn": "Courage and Bravery both mean strength in the face of difficulty or fear.",
+        "explanationHi": "Courage और Bravery दोनों का अर्थ साहस या वीरता होता है।"
+      },
+      {
+        "id": "vi_q4",
+        "subjectEn": "Mathematics",
+        "subjectHi": "गणित",
+        "questionEn": "[DEMO] If 5 notebooks cost ₹125, how much will 8 notebooks cost?",
+        "questionHi": "[DEMO] यदि 5 कॉपियों की कीमत ₹125 है, तो 8 कॉपियों की कीमत कितनी होगी?",
+        "optionsEn": ["₹175", "₹200", "₹225", "₹250"],
+        "optionsHi": ["₹175", "₹200", "₹225", "₹250"],
+        "correctIndex": 1,
+        "explanationEn": "Cost of 1 notebook = 125 / 5 = ₹25. Cost of 8 notebooks = 8 × 25 = ₹200.",
+        "explanationHi": "1 कॉपी की कीमत = 125 / 5 = ₹25। 8 कॉपियों की कीमत = 8 × 25 = ₹200।"
+      }
+    ]
+  },
+  {
+    "id": "mock_class_ix",
+    "courseId": "class_ix",
+    "titleEn": "Class IX Entrance Foundation Test",
+    "titleHi": "कक्षा 9 प्रवेश अभ्यास टेस्ट",
+    "levelLabel": "Class IX",
+    "durationMinutes": 8,
+    "isDemo": true,
+    "descriptionEn": "Original DEMO questions aligned to NCERT Class VIII Maths, Science, and English.",
+    "descriptionHi": "NCERT कक्षा 8 गणित, विज्ञान और अंग्रेज़ी के मूल DEMO प्रश्न।",
+    "questions": [
+      {
+        "id": "ix_q1",
+        "subjectEn": "Science",
+        "subjectHi": "विज्ञान",
+        "questionEn": "[DEMO] Which non-metal exists as a liquid at room temperature?",
+        "questionHi": "[DEMO] कौन सी अधातु कमरे के तापमान पर द्रव अवस्था में पाई जाती है?",
+        "optionsEn": ["Mercury", "Bromine", "Iodine", "Phosphorus"],
+        "optionsHi": ["पारा (Mercury)", "ब्रोमीन (Bromine)", "आयोडीन", "फॉस्फोरस"],
+        "correctIndex": 1,
+        "explanationEn": "Bromine is a non-metal that is liquid at room temperature (Mercury is a liquid metal).",
+        "explanationHi": "ब्रोमीन एकमात्र अधातु है जो कमरे के तापमान पर द्रव होती है (पारा एक द्रव धातु है)।"
+      },
+      {
+        "id": "ix_q2",
+        "subjectEn": "Mathematics",
+        "subjectHi": "गणित",
+        "questionEn": "[DEMO] What is the cube root of 1728?",
+        "questionHi": "[DEMO] 1728 का घनमूल (Cube Root) क्या है?",
+        "optionsEn": ["11", "12", "14", "16"],
+        "optionsHi": ["11", "12", "14", "16"],
+        "correctIndex": 1,
+        "explanationEn": "12 × 12 × 12 = 144 × 12 = 1728.",
+        "explanationHi": "12 × 12 × 12 = 1728।"
+      },
+      {
+        "id": "ix_q3",
+        "subjectEn": "Science",
+        "subjectHi": "विज्ञान",
+        "questionEn": "[DEMO] The SI unit of pressure is:",
+        "questionHi": "[DEMO] दाब (Pressure) का SI मात्रक क्या है?",
+        "optionsEn": ["Newton", "Joule", "Pascal", "Watt"],
+        "optionsHi": ["न्यूटन", "जूल", "पास्कल", "वाट"],
+        "correctIndex": 2,
+        "explanationEn": "Pressure = Force / Area (N/m²), which is called Pascal (Pa).",
+        "explanationHi": "दाब = बल / क्षेत्रफल (N/m²), जिसे पास्कल (Pa) कहते हैं।"
+      },
+      {
+        "id": "ix_q4",
+        "subjectEn": "English",
+        "subjectHi": "अंग्रेज़ी",
+        "questionEn": "[DEMO] Choose the passive voice of: 'She writes a letter.'",
+        "questionHi": "[DEMO] 'She writes a letter.' का सही Passive Voice चुनें:",
+        "optionsEn": [
+          "A letter was written by her.",
+          "A letter is written by her.",
+          "A letter is being written by her.",
+          "A letter has been written by her."
+        ],
+        "optionsHi": [
+          "A letter was written by her.",
+          "A letter is written by her.",
+          "A letter is being written by her.",
+          "A letter has been written by her."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Simple Present Active (writes) converts to 'is/am/are + V3' -> 'A letter is written by her.'",
+        "explanationHi": "Simple Present Active का Passive रूप 'is + V3' होता है: 'A letter is written by her.'।"
+      }
+    ]
+  },
+  {
+    "id": "mock_ug_bsc",
+    "courseId": "ug_bsc",
+    "titleEn": "BSc & BCom Quantitative / Science Practice Test",
+    "titleHi": "BSc व BCom विज्ञान / मात्रात्मक अभ्यास टेस्ट",
+    "levelLabel": "Undergraduate • BSc/BCom",
+    "durationMinutes": 8,
+    "isDemo": true,
+    "descriptionEn": "Original DEMO questions covering Physics, Chemistry, Economics, and Quantitative Aptitude.",
+    "descriptionHi": "भौतिकी, रसायन, अर्थशास्त्र और मात्रात्मक अभिरुचि के मूल DEMO प्रश्न।",
+    "questions": [
+      {
+        "id": "bsc_q1",
+        "subjectEn": "Chemistry",
+        "subjectHi": "रसायन विज्ञान",
+        "questionEn": "[DEMO] What is the hybridization of carbon in methane (CH4)?",
+        "questionHi": "[DEMO] मीथेन (CH4) में कार्बन का संकरण (Hybridization) क्या है?",
+        "optionsEn": ["sp", "sp²", "sp³", "dsp²"],
+        "optionsHi": ["sp", "sp²", "sp³", "dsp²"],
+        "correctIndex": 2,
+        "explanationEn": "Carbon in CH4 forms 4 sigma bonds with tetrahedral geometry, corresponding to sp³ hybridization.",
+        "explanationHi": "CH4 में कार्बन 4 सिग्मा बंध बनाता है, अतः इसका संकरण sp³ है।"
+      },
+      {
+        "id": "bsc_q2",
+        "subjectEn": "Physics",
+        "subjectHi": "भौतिकी",
+        "questionEn": "[DEMO] Two resistors of 6 Ω and 3 Ω are connected in parallel. Their equivalent resistance is:",
+        "questionHi": "[DEMO] 6 Ω और 3 Ω के दो प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध होगा:",
+        "optionsEn": ["9 Ω", "4.5 Ω", "2 Ω", "1.5 Ω"],
+        "optionsHi": ["9 Ω", "4.5 Ω", "2 Ω", "1.5 Ω"],
+        "correctIndex": 2,
+        "explanationEn": "R_eq = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω.",
+        "explanationHi": "R_eq = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω।"
+      },
+      {
+        "id": "bsc_q3",
+        "subjectEn": "Commerce & Economics",
+        "subjectHi": "वाणिज्य व अर्थशास्त्र",
+        "questionEn": "[DEMO] Who acts as the central bank and monetary authority of India?",
+        "questionHi": "[DEMO] भारत के केंद्रीय बैंक और मौद्रिक प्राधिकरण के रूप में कौन कार्य करता है?",
+        "optionsEn": ["SBI", "SEBI", "RBI", "NABARD"],
+        "optionsHi": ["SBI", "SEBI", "RBI", "NABARD"],
+        "correctIndex": 2,
+        "explanationEn": "The Reserve Bank of India (RBI), established in 1935, is India's central bank.",
+        "explanationHi": "भारतीय रिज़र्व बैंक (RBI), जिसकी स्थापना 1935 में हुई, भारत का केंद्रीय बैंक है।"
+      },
+      {
+        "id": "bsc_q4",
+        "subjectEn": "Quantitative Aptitude",
+        "subjectHi": "मात्रात्मक अभिरुचि",
+        "questionEn": "[DEMO] A trader sells an item at ₹540 making a 20% profit. What was the cost price?",
+        "questionHi": "[DEMO] एक व्यापारी एक वस्तु ₹540 में बेचकर 20% लाभ कमाता है। क्रय मूल्य क्या था?",
+        "optionsEn": ["₹420", "₹440", "₹450", "₹480"],
+        "optionsHi": ["₹420", "₹440", "₹450", "₹480"],
+        "correctIndex": 2,
+        "explanationEn": "CP = SP × 100 / (100 + 20) = 540 × 100 / 120 = ₹450.",
+        "explanationHi": "क्रय मूल्य = 540 × 100 / 120 = ₹450।"
+      }
+    ]
+  }
+]

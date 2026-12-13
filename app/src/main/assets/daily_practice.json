@@ -1,0 +1,84 @@
+[
+  {
+    "id": "dp_1",
+    "subjectEn": "Indo-Islamic Culture",
+    "subjectHi": "इंडो-इस्लामिक कल्चर",
+    "questionEn": "[DEMO] On which date was the foundation stone of MAO College laid in 1877?",
+    "questionHi": "[DEMO] 1877 में एम.ए.ओ. कॉलेज की आधारशिला किस तिथि को रखी गई थी?",
+    "optionsEn": ["24 May 1877", "8 January 1877", "17 October 1877", "1 December 1877"],
+    "optionsHi": ["24 मई 1877", "8 जनवरी 1877", "17 अक्टूबर 1877", "1 दिसंबर 1877"],
+    "correctIndex": 1,
+    "explanationEn": "Lord Lytton laid the foundation stone of Muhammadan Anglo-Oriental (MAO) College on 8 January 1877.",
+    "explanationHi": "8 जनवरी 1877 को लॉर्ड लिटन ने एम.ए.ओ. कॉलेज की आधारशिला रखी थी।"
+  },
+  {
+    "id": "dp_2",
+    "subjectEn": "General Science",
+    "subjectHi": "सामान्य विज्ञान",
+    "questionEn": "[DEMO] What is the pH value of pure water at 25°C?",
+    "questionHi": "[DEMO] 25°C पर शुद्ध जल का pH मान कितना होता है?",
+    "optionsEn": ["5", "7", "9", "14"],
+    "optionsHi": ["5", "7", "9", "14"],
+    "correctIndex": 1,
+    "explanationEn": "Pure water is neutral with a pH of 7 at 25°C.",
+    "explanationHi": "25°C पर शुद्ध जल उदासीन होता है और इसका pH मान 7 होता है।"
+  },
+  {
+    "id": "dp_3",
+    "subjectEn": "Indian Polity",
+    "subjectHi": "भारतीय राजव्यवस्था",
+    "questionEn": "[DEMO] Which Schedule of the Indian Constitution lists the official languages?",
+    "questionHi": "[DEMO] भारतीय संविधान की किस अनुसूची में आधिकारिक भाषाओं का उल्लेख है?",
+    "optionsEn": ["Fifth Schedule", "Seventh Schedule", "Eighth Schedule", "Tenth Schedule"],
+    "optionsHi": ["पांचवीं अनुसूची", "सातवीं अनुसूची", "आठवीं अनुसूची", "दसवीं अनुसूची"],
+    "correctIndex": 2,
+    "explanationEn": "The Eighth Schedule of the Indian Constitution recognizes 22 official languages.",
+    "explanationHi": "भारतीय संविधान की आठवीं अनुसूची में 22 आधिकारिक भाषाएं सूचीबद्ध हैं।"
+  },
+  {
+    "id": "dp_4",
+    "subjectEn": "Mathematics",
+    "subjectHi": "गणित",
+    "questionEn": "[DEMO] The HCF and LCM of two numbers are 12 and 72. If one number is 24, what is the other?",
+    "questionHi": "[DEMO] दो संख्याओं का म.स. 12 और ल.स. 72 है। यदि एक संख्या 24 है, तो दूसरी संख्या क्या होगी?",
+    "optionsEn": ["18", "36", "48", "60"],
+    "optionsHi": ["18", "36", "48", "60"],
+    "correctIndex": 1,
+    "explanationEn": "Second number = (HCF × LCM) / First number = (12 × 72) / 24 = 36.",
+    "explanationHi": "दूसरी संख्या = (12 × 72) / 24 = 36।"
+  },
+  {
+    "id": "dp_5",
+    "subjectEn": "English",
+    "subjectHi": "अंग्रेज़ी",
+    "questionEn": "[DEMO] Select the correct antonym of 'TRANSPARENT':",
+    "questionHi": "[DEMO] 'TRANSPARENT' का सही विलोम शब्द चुनें:",
+    "optionsEn": ["Clear", "Opaque", "Bright", "Visible"],
+    "optionsHi": ["Clear", "Opaque", "Bright", "Visible"],
+    "correctIndex": 1,
+    "explanationEn": "Opaque means not letting light pass through (opposite of transparent).",
+    "explanationHi": "Opaque (अपारदर्शी), Transparent (पारदर्शी) का विलोम है।"
+  },
+  {
+    "id": "dp_6",
+    "subjectEn": "Legal Aptitude",
+    "subjectHi": "विधिक अभिरुचि",
+    "questionEn": "[DEMO] The Latin maxim 'Ignorantia juris non excusat' translates to:",
+    "questionHi": "[DEMO] लैटिन सूत्र 'Ignorantia juris non excusat' का अर्थ है:",
+    "optionsEn": [
+      "Justice delayed is justice denied",
+      "Ignorance of law is no excuse",
+      "The law speaks for itself",
+      "Let the decision stand"
+    ],
+    "optionsHi": [
+      "न्याय में देरी न्याय से वंचित करना है",
+      "कानून की अज्ञानता कोई बहाना नहीं है",
+      "कानून स्वयं बोलता है",
+      "निर्णय को यथावत रहने दें"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "Every person is presumed to know the law; ignorance of law is generally not a valid legal defence.",
+    "explanationHi": "कानून की जानकारी न होना किसी अपराध से बचाव का आधार नहीं बन सकता।"
+  }
+]
